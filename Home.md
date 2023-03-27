@@ -91,3 +91,24 @@ Acceptance criteria:
 
 * Users should be able to access the list of courses
 * Course materials should be downloadable
+
+User Story:
+
+* As a user, I want to be able to reset my password if I forget it
+
+Story Point: 3
+
+Task: Implement password reset functionality 
+
+Assigned to: Mansi 
+
+Effort Estimate: A few hours
+
+Priority: Medium
+
+Acceptance Criteria:
+
+* The user should be able to reset their password from the login page
+* When resetting their password, the user should be prompted to enter their email address.
+* If the email address is valid, the user should receive an email with a link to reset their password.
+* Clicking on the link should take the user to a page where they can enter a new password.
