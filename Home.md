@@ -31,6 +31,8 @@ Effort Estimate: a few hours
 
 Priority: Medium
 
+Story Point: 2
+
 Acceptance criteria:
 
 * Users should be able to access discussion forums. 
@@ -49,6 +51,8 @@ Effort Estimate: a few hours
 
 Priority: Medium
 
+Story Point: 3
+
 Acceptance criteria:
 
 * Users should be able to manage their notification preferences
@@ -66,6 +70,8 @@ Assigned To: Sadikul and Joshua
 Effort Estimate: a few hours
 
 Priority: Medium
+
+Story Point: 2
 
 Acceptance criteria:
 
