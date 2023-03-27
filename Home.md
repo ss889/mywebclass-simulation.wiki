@@ -23,6 +23,12 @@ User Story:
 
 * As a user, I want to be able to interact with other students and instructors, so that I can ask questions and get help when needed.
 
+Story Point: 2
+
+* As a user, I want to be able to track my progress and view my grades, so that I can monitor my performance and see areas that need improvement.
+
+Story Point: 3
+
 Task: Develop a discussion forum for students and instructors to communicate.
 
 Assigned To: Sadikul 
@@ -30,8 +36,6 @@ Assigned To: Sadikul
 Effort Estimate: a few hours
 
 Priority: Medium
-
-Story Point: 2
 
 Acceptance criteria:
 
@@ -42,6 +46,12 @@ Acceptance criteria:
 User Story:
 
 * As a user, I want to be able to receive notifications about upcoming assignments, deadlines, and events, so that I can stay on track and not miss anything important.
+
+Story Point: 2
+
+* As a user, I want to be able to register for courses, so that I can enroll in the courses that I am interested in.
+
+Story Point: 2
 
 Task: Create a calendar page to display important dates and events.
 
@@ -63,6 +73,12 @@ User Story:
 
 * As a user, I want to be able to access course materials, so that I can learn and complete the coursework.
 
+Story Point: 2
+
+* As a user, I want to be able to track my progress and view my grades, so that I can monitor my performance and see areas that need improvement.
+
+Story Point: 3
+
 Task: Develop a page for users to access course materials.
 
 Assigned To: Sadikul and Joshua 
@@ -70,8 +86,6 @@ Assigned To: Sadikul and Joshua
 Effort Estimate: a few hours
 
 Priority: Medium
-
-Story Point: 2
 
 Acceptance criteria:
 
